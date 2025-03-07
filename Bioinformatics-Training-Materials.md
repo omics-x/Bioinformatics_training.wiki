@@ -17,3 +17,30 @@ If the SRA toolkit is working, it will produce some output by running following 
 ```bash
 ./fastq-dump --split-files SRR32583844
 ```
+This will download the paired-end reads as:
+
+SRR32583844_1.fastq (forward reads)
+SRR32583844_2.fastq (reverse reads)
+
+3. Install the FastQC tools and BWA for reference alignment
+```bash
+brew install bwa
+```
+4. Get the human reference genome and decompress the genome file
+```bash
+wget https://ftp.ensembl.org/pub/release-113/fasta/homo_sapiens/dna/Homo_sapiens.GRCh38.dna.primary_assembly.fa.gz .
+gunzip Homo_sapiens.GRCh38.dna.primary_assembly.fa.gz
+```
+5. Index the human reference genome file 
+
+```bash
+bwa index Homo_sapiens.GRCh38.dna.primary_assembly.fa
+```
+
+
+
+
+
+
+
+
