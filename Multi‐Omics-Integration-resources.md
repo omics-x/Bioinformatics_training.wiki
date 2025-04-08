@@ -4,3 +4,7 @@ There are multiple resources for the multi-omics integration. Some of the very u
 [Welcome to Genomic Insights by Ding Yang ](https://dewey-wang.github.io/Compgen-2025/)
 
 This course also provides practical lessons related to computational genomics [Book](https://compgenomr.github.io/book/), and also recorded lectures [Youtube channel](https://www.youtube.com/@biods9181)
+
+## IntegrAO tool use Graph neural networks (GNN) for Multi-Omics Integration
+
+All the code on a simulated datasets is provided on github link: [IntegrAO](https://github.com/bowang-lab/IntegrAO)
