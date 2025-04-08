@@ -1,0 +1,6 @@
+###  Multi-Omics Integration course
+There are multiple resources for the multi-omics integration. Some of the very useful links for the omics integration are as follows
+
+[Welcome to Genomic Insights by Ding Yang ](https://dewey-wang.github.io/Compgen-2025/)
+
+This course also provides practical lessons related to computational genomics [Book](https://compgenomr.github.io/book/), and also recorded lectures [Youtube channel](https://www.youtube.com/@biods9181)
