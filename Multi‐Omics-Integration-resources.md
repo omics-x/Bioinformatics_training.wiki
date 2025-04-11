@@ -8,3 +8,6 @@ This course also provides practical lessons related to computational genomics [B
 ## IntegrAO tool use Graph neural networks (GNN) for Multi-Omics Integration
 
 All the code on a simulated datasets is provided on github link: [IntegrAO](https://github.com/bowang-lab/IntegrAO)
+
+## Multi-Omics Integration using PPMI dataset 
+[Multi-omic Graph Diagnosis using PPMI](https://github.com/biomedicalinformaticsgroup/MOGDx-PPMI)
