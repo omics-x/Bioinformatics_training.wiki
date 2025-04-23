@@ -13,4 +13,6 @@ All the code on a simulated datasets is provided on github link: [IntegrAO](http
 [Multi-omic Graph Diagnosis using PPMI](https://github.com/biomedicalinformaticsgroup/MOGDx-PPMI)
 
 ## Metabolomics data analysis QC
+[MetabolomicsR package ](https://xikunhan.github.io/metabolomicsR/articles/Introduction.html)
 [Metabolomics QC basics](https://xbiomeanalysis.github.io/Metabolomics_Aanlysis/)
+
